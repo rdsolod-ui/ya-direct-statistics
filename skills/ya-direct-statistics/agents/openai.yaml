@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yandex Direct Statistics"
+  short_description: "Build and audit Yandex Direct reports"
+  default_prompt: "Use $ya-direct-statistics to build a precise Yandex Direct statistics report."

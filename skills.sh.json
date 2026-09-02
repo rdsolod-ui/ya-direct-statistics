@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Yandex Direct Statistics",
+      "description": "Build, audit and safely operate Yandex Direct reports.",
+      "skills": [
+        "ya-direct-statistics"
+      ]
+    }
+  ]
+}
