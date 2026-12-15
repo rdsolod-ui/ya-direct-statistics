@@ -1,0 +1,77 @@
+{
+  "daily_cost_tolerance": "0.01",
+  "detail": {
+    "status": "ready",
+    "complete": true,
+    "scope": {
+      "account": "demo",
+      "campaign": "demo-campaign",
+      "timezone": "Europe/Moscow",
+      "currency": "RUB",
+      "vat": "net",
+      "model": "auto",
+      "accepted_goal": "form",
+      "quiz_goal": "start",
+      "filter_key": "all",
+      "from": "2026-01-05",
+      "through": "2026-01-06"
+    },
+    "rows": [
+      {
+        "key": "site.example",
+        "date": "2026-01-05",
+        "cost": "7.11",
+        "clicks": 2,
+        "impressions": 20,
+        "accepted": 0,
+        "quiz": 1
+      },
+      {
+        "key": "site.example",
+        "date": "2026-01-06",
+        "cost": "7.11",
+        "clicks": 2,
+        "impressions": 20,
+        "accepted": 0,
+        "quiz": 1
+      }
+    ]
+  },
+  "control": {
+    "status": "ready",
+    "complete": true,
+    "scope": {
+      "account": "demo",
+      "campaign": "demo-campaign",
+      "timezone": "Europe/Moscow",
+      "currency": "RUB",
+      "vat": "net",
+      "model": "auto",
+      "accepted_goal": "form",
+      "quiz_goal": "start",
+      "filter_key": "all",
+      "from": "2026-01-05",
+      "through": "2026-01-06"
+    },
+    "rows": [
+      {
+        "key": "total",
+        "date": "2026-01-05",
+        "cost": "7.10",
+        "clicks": 2,
+        "impressions": 20,
+        "accepted": 0,
+        "quiz": 1
+      },
+      {
+        "key": "total",
+        "date": "2026-01-06",
+        "cost": "7.10",
+        "clicks": 2,
+        "impressions": 20,
+        "accepted": 0,
+        "quiz": 1
+      }
+    ]
+  }
+}

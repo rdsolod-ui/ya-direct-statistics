@@ -116,3 +116,7 @@ was authorized, include object-level results and rollback or recovery status.
 2. До объединения сверни каждую таблицу до согласованного уровня. Проверь сумму расходов до и после соединения. При двух сделках на один лид расход нельзя удваивать. Покажи долю несвязанных записей, неоднозначные пары и задержки.
 
 3. Рассчитай CPL и стоимость квалифицированного лида по уникальным ID. При расходе 1200 и двух лидах CPL равен 600. При неизвестном числе оплат оставь показатель пустым. Расхождения раздели на отсутствие перехода, согласия, идентификатора, доставки и задержку отчёта.
+
+## Daily reconciliation
+
+Before using spend to exclude placements or replace ads, follow the [daily reconciliation procedure](references/daily-reconciliation.md) and check [two sample exports](references/reconcile-example.json). Do not act on missing coverage.
